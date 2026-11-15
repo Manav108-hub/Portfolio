@@ -32,6 +32,14 @@ export const SITE_SMART_KITCHEN =
 
 export const PROJECTS: ProjectConfig[] = [
   {
+    label: "Aurena",
+    title: "Aurena Fashion",
+    video: VIDEO_AURENA,
+    website: SITE_AURENA,
+    desc: "Fashion store with Razorpay payments and an admin panel.",
+    tech: ["next", "express", "prisma", "razorpay", "aws"],
+  },
+  {
     label: "Libaas",
     title: "Pooja's Libaas",
     video: VIDEO_LIBAAS,
@@ -40,12 +48,20 @@ export const PROJECTS: ProjectConfig[] = [
     tech: ["next", "express", "prisma", "aws", "postgres"],
   },
   {
-    label: "Aurena",
-    title: "Aurena Fashion",
-    video: VIDEO_AURENA,
-    website: SITE_AURENA,
-    desc: "Fashion store with Razorpay payments and an admin panel.",
-    tech: ["next", "express", "prisma", "razorpay", "aws"],
+    label: "Kitchen",
+    title: "Smart Kitchen",
+    video: VIDEO_SMART_KITCHEN,
+    website: SITE_SMART_KITCHEN,
+    desc: "Smart Kitchen: a full-stack app with Razorpay payments.",
+    tech: [
+      "next",
+      "vercel",
+      "express",
+      "prisma",
+      "postgres",
+      "razorpay",
+      "aws",
+    ],
   },
   {
     label: "AI Species",
@@ -55,16 +71,7 @@ export const PROJECTS: ProjectConfig[] = [
     desc: "Image classifier at 90% accuracy, predictions in under 200 ms.",
     tech: ["python", "tf", "opencv"],
   },
-  {
-    label: "Kitchen",
-    title: "Smart Kitchen",
-    video: VIDEO_SMART_KITCHEN,
-    website: SITE_SMART_KITCHEN,
-    desc: "Smart Kitchen: a full-stack app with Razorpay payments.",
-    tech: ["next", "vercel", "express", "prisma", "postgres", "razorpay", "aws"],
-  },
 ];
 
 export const projects = PROJECTS;
 export default PROJECTS;
-
