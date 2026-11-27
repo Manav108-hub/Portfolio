@@ -1,0 +1,27 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="326.219" height="326.219" viewBox="0 0 326.219 326.219" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 26">
+<circle id="Ellipse 9" cx="163.109" cy="163.109" r="163.109" fill="#1D0201"/>
+<path id="Ellipse 13" d="M125.936 321.926C88.525 313.17 55.4059 291.487 32.4169 260.701L163.109 163.109L125.936 321.926Z" fill="url(#pattern0_0_111)"/>
+<path id="Ellipse 14" d="M200.283 4.29271C237.694 13.0493 270.813 34.7317 293.802 65.5179L163.11 163.11L200.283 4.29271Z" fill="url(#pattern1_0_111)"/>
+<g id="Ellipse 10">
+<circle cx="163.109" cy="163.109" r="47.6158" fill="#1D0201"/>
+<path d="M210.322 156.89C210.588 158.925 210.725 161.001 210.725 163.109C210.725 165.217 210.588 167.293 210.322 169.328M207.112 144.882C205.506 141.011 203.405 137.398 200.887 134.121M192.097 125.331C188.82 122.813 185.207 120.712 181.336 119.106M169.328 115.896C167.293 115.63 165.217 115.493 163.109 115.493C161.001 115.493 158.925 115.63 156.89 115.896M144.882 119.106C141.011 120.712 137.398 122.813 134.121 125.331M125.331 134.121C122.813 137.398 120.712 141.011 119.106 144.882M115.896 156.89C115.63 158.925 115.493 161.001 115.493 163.109C115.493 165.217 115.63 167.293 115.896 169.328M119.106 181.336C120.712 185.207 122.813 188.82 125.331 192.097M134.121 200.887C137.398 203.405 141.011 205.506 144.882 207.112M156.89 210.322C158.925 210.588 161.001 210.725 163.109 210.725C165.217 210.725 167.293 210.588 169.328 210.322M181.336 207.112C185.207 205.506 188.82 203.405 192.097 200.887M200.887 192.097C203.405 188.82 205.506 185.207 207.112 181.336" stroke-width="0.991996" stroke-linecap="round" stroke="#FFF2D0"/>
+</g>
+<circle id="Ellipse 11" cx="162.771" cy="163.447" r="40.5241" fill="#620C29"/>
+<circle id="Ellipse 12" cx="163.109" cy="163.109" r="22.6259" fill="#FFF2D0"/>
+</g>
+<defs>
+<pattern id="pattern0_0_111" patternUnits="userSpaceOnUse" patternTransform="matrix(7.43997 0 0 7.43997 3.59675e-05 1.50712e-06)" preserveAspectRatio="none" viewBox="0 0 15 15" width="1" height="1">
+<g id="pattern0_0_111_inner">
+<g id="Frame 6">
+<circle id="Ellipse 2" cx="7.5" cy="7.5" r="1" fill="white"/>
+</g>
+</g>
+</pattern><pattern id="pattern1_0_111" patternUnits="userSpaceOnUse" patternTransform="matrix(-7.43997 -6.50423e-07 6.50423e-07 -7.43997 326.219 326.219)" preserveAspectRatio="none" viewBox="0 0 15 15" width="1" height="1">
+<g id="pattern1_0_111_inner">
+<g id="Frame 6">
+<circle id="Ellipse 2" cx="7.5" cy="7.5" r="1" fill="white"/>
+</g>
+</g>
+</pattern></defs>
+</svg>

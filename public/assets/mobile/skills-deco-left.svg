@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="71.1082" height="48.8907" viewBox="0 0 71.1082 48.8907" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 18">
+<path id="Polygon 5" d="M12.8306 2.54224L58.2778 2.54232L71.1082 15.3728L71.1081 33.5178L58.2776 46.3482L12.8304 46.3481L0 33.5176L7.8948e-05 15.3726L12.8306 2.54224Z" fill="#9B0000"/>
+<path id="Vector" d="M19.0494 0L42.9705 8.81116e-05L48.0584 5.08467L53.8151 5.08469L65.1222 16.3687L65.1221 32.3265L53.815 43.6104L48.2541 43.6104L42.9703 48.8906L19.0492 48.8905L2.2489 32.6065V16.7913L19.0494 0Z" fill="#1D0201"/>
+<g id="Rectangle 27">
+<rect x="21.3164" width="20.534" height="48.8906" fill="#1D0201"/>
+<rect x="21.3164" width="20.534" height="48.8906" fill="url(#pattern0_0_276)" fill-opacity="0.6"/>
+</g>
+</g>
+<defs>
+<pattern id="pattern0_0_276" patternUnits="userSpaceOnUse" patternTransform="matrix(3.16966 0 0 3.16966 21.3164 0)" preserveAspectRatio="none" viewBox="0 0 15 15" width="1" height="1">
+<g id="pattern0_0_276_inner">
+<g id="Frame 6">
+<circle id="Ellipse 2" cx="7.5" cy="7.5" r="1" fill="white"/>
+</g>
+</g>
+</pattern></defs>
+</svg>

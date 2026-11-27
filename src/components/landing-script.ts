@@ -519,6 +519,20 @@ export function initLanding(root: HTMLElement): () => void {
     const flightFinished = targetFlight >= 1 && smoothFlight >= 0.98;
     const flightAtStart = targetFlight <= 0 && smoothFlight <= 0.02;
 
+    // Sideways input (trackpad swipe, tilt wheel, Shift + wheel) flies the ship too.
+    // It is always cancelled here so a swipe cannot trigger browser back / forward.
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(scrollY_board - JT) <= 80) {
+      e.preventDefault();
+      targetScrollY = JT * S;
+      smoothScrollY = JT * S;
+      if (Math.abs(window.scrollY - JT * S) > 1) {
+        window.scrollTo(0, JT * S);
+      }
+      const dx = e.deltaMode === 1 ? e.deltaX * 32 : e.deltaX;
+      targetFlight = Math.max(0, Math.min(1, targetFlight + dx * 0.00018));
+      return;
+    }
+
     const atJourney = Math.abs(scrollY_board - JT) <= 30;
     const enteringFromAbove = e.deltaY > 0 && scrollY_board >= JT - 80 && scrollY_board < JT && !flightFinished;
     const enteringFromBelow = e.deltaY < 0 && scrollY_board <= JT + 80 && scrollY_board > JT && !flightAtStart;
@@ -570,21 +584,28 @@ export function initLanding(root: HTMLElement): () => void {
   };
   addEventListener("wheel", onWheel, { passive: false, signal: ac.signal });
 
-  let touchStartY = 0;
+  let touchStartX = 0, touchStartY = 0;
   addEventListener("touchstart", (e: TouchEvent) => {
+    touchStartX = e.touches[0].clientX;
     touchStartY = e.touches[0].clientY;
   }, { passive: true, signal: ac.signal });
 
   addEventListener("touchmove", (e: TouchEvent) => {
     const scrollY_board = window.scrollY / S;
-    const currentY = e.touches[0].clientY;
-    const dy = touchStartY - currentY;
+    const currentX = e.touches[0].clientX, currentY = e.touches[0].clientY;
+    const dx = touchStartX - currentX;
+    let dy = touchStartY - currentY;
+    touchStartX = currentX;
     touchStartY = currentY;
+    // Over the Journey, a mostly sideways swipe counts the same as an up / down one.
+    const sideways = Math.abs(dx) > Math.abs(dy);
+    if (sideways) dy = dx;
 
     const flightFinished = targetFlight >= 1 && smoothFlight >= 0.98;
     const flightAtStart = targetFlight <= 0 && smoothFlight <= 0.02;
 
     if (Math.abs(scrollY_board - JT) <= 40) {
+      if (sideways) e.preventDefault();
       if (dy > 0 && !flightFinished) {
         e.preventDefault();
         window.scrollTo(0, JT * S);
@@ -601,12 +622,12 @@ export function initLanding(root: HTMLElement): () => void {
     const scrollY_board = window.scrollY / S;
     if (Math.abs(scrollY_board - JT) <= 35) {
       const step = (e.key === "PageDown" || e.key === "PageUp") ? 0.25 : 0.08;
-      if (e.key === "ArrowDown" || e.key === "PageDown" || e.key === " ") {
+      if (e.key === "ArrowDown" || e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") {
         if (targetFlight < 1) {
           e.preventDefault();
           targetFlight = Math.min(1, targetFlight + step);
         }
-      } else if (e.key === "ArrowUp" || e.key === "PageUp") {
+      } else if (e.key === "ArrowUp" || e.key === "ArrowLeft" || e.key === "PageUp") {
         if (targetFlight > 0) {
           e.preventDefault();
           targetFlight = Math.max(0, targetFlight - step);

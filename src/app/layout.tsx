@@ -4,6 +4,7 @@ import "./globals.css";
 import "@/components/landing.css";
 import "@/components/sections.css";
 import "@/components/cursor.css";
+import "@/components/mobile/mobile.css";
 import CustomCursor from "@/components/CustomCursor";
 
 const alexandria = Alexandria({ subsets: ["latin"], weight: "900", variable: "--font-alexandria" });

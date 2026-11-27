@@ -1,5 +1,5 @@
-import Landing from "@/components/Landing";
+import ResponsiveLanding from "@/components/ResponsiveLanding";
 
 export default function Home() {
-  return <Landing />;
+  return <ResponsiveLanding />;
 }
